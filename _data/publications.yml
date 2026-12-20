@@ -1,0 +1,125 @@
+# Display order: first and co-first authorship first, then other work.
+# Within each group, use descending publication year (preprint year if unpublished).
+# A trailing * marks each equal contributor.
+- title: "Unified Diffusion VLA: Vision-Language-Action Model via Joint Discrete Denoising Diffusion Process"
+  venue: ICLR 2026
+  authors: Jiayi Chen*, Wenxuan Song*, Pengxiang Ding, Ziyang Zhou, Han Zhao, Feilong Tang, Donglin Wang, Haoang Li
+  image: {file: ud-vla.png, width: 1080, height: 360}
+  paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/e187897ed7780a579a0d76fd4a35d107-Abstract-Conference.html
+  preprint: https://arxiv.org/abs/2511.01718
+  project: https://irpn-eai.github.io/UD-VLA.github.io/
+  code: https://github.com/OpenHelix-Team/Unified-Diffusion-VLA
+
+- title: "DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching"
+  venue: Preprint 2026
+  authors: Jiayi Chen*, Wenxuan Song*, Jiaxin Fang, Ruiqing Yin, Jingbo Wang, Shuai Chen, Jieyuan Pei, Yikai Qin, Feifan Chen, Haodong Yan, Zhide Zhong, Wen Chen, Yan Wang, Yuxiang Gao, Haoang Li
+  paper: https://arxiv.org/abs/2603.26320
+  project: https://chris1220313648.github.io/DFM-VLA/
+
+- title: "Fast-dVLA: Accelerating Discrete Diffusion VLA to Real-Time Performance"
+  venue: ECCV 2026
+  authors: Wenxuan Song*, Jiayi Chen*, Shuai Chen*, Jingbo Wang, Pengxiang Ding, Han Zhao, Yikai Qin, Xinhu Zheng, Donglin Wang, Yan Wang, Haoang Li
+  paper: https://doi.org/10.1007/978-3-032-37013-6_20
+  preprint: https://arxiv.org/abs/2603.25661
+  project: https://chris1220313648.github.io/Fast-dVLA/
+
+- title: "Towards More Efficient Decoding for Autoregressive Vision-Language-Action Models"
+  model: CEED-VLA
+  venue: ECCV 2026
+  authors: Wenxuan Song*, Jiayi Chen*, Pengxiang Ding, Yuxin Huang, Han Zhao, Yinchuan Li, Yingcong Chen, Donglin Wang, Haoang Li
+  image: {file: ceed-vla.png, width: 1333, height: 648}
+  paper: https://doi.org/10.1007/978-3-032-37577-3_27
+  preprint: https://arxiv.org/abs/2506.13725
+  project: https://irpn-eai.github.io/CEED-VLA/
+  code: https://github.com/OpenHelix-Team/CEED-VLA
+
+- title: "Rethinking the Practicality of Vision-Language-Action Model: A Comprehensive Benchmark and an Improved Baseline"
+  venue: ICRA 2026
+  authors: Wenxuan Song*, Jiayi Chen*, Xiaoquan Sun*, Huashuo Lei, Yikai Qin, Wei Zhao, Pengxiang Ding, Han Zhao, Tongxin Wang, Pengxu Hou, Zhide Zhong, Haodong Yan, Donglin Wang, Jun Ma, Haoang Li
+  paper: https://doi.org/10.1109/ICRA57385.2026.11696071
+  preprint: https://arxiv.org/abs/2602.22663
+  code: https://github.com/OpenHelix-Team/LLaVA-VLA
+
+- title: A Dual-System Vision-Language-Action Model for Rational Manipulation
+  model: RationalVLA
+  venue: IEEE/ASME Transactions on Mechatronics 2026
+  authors: Wenxuan Song, Jiayi Chen, Wenxue Li, Xu He, Xinhu Zheng, Zhe Liu, Hesheng Wang, Haoang Li
+  image: {file: rational-vla.png, width: 1715, height: 755}
+  paper: https://doi.org/10.1109/TMECH.2026.3658581
+  preprint: https://arxiv.org/abs/2506.10826
+  project: https://irpn-eai.github.io/RationalVLA/
+  note: Wenxuan Song and Jiayi Chen contributed equally to the preprint.
+
+- title: "PD-VLA: Accelerating Vision-Language-Action Model Integrated with Action Chunking via Parallel Decoding"
+  venue: IROS 2025
+  authors: Wenxuan Song*, Jiayi Chen*, Pengxiang Ding, Han Zhao, Wei Zhao, Zhide Zhong, Zongyuan Ge, Zhijun Li, Donglin Wang, Lujia Wang, Jun Ma, Haoang Li
+  image: {file: PD-VLA.png, width: 1190, height: 456}
+  paper: https://doi.org/10.1109/IROS60139.2025.11247519
+  preprint: https://arxiv.org/abs/2503.02310
+
+# Other collaborations
+- title: "ReconVLA: Reconstructive Vision-Language-Action Model as Effective Robot Perceiver"
+  venue: AAAI 2026
+  award: Outstanding Paper Award
+  award_url: https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/
+  authors: Wenxuan Song, Ziyang Zhou, Han Zhao, Jiayi Chen, Pengxiang Ding, Haodong Yan, Yuxin Huang, Feilong Tang, Donglin Wang, Haoang Li
+  image: {file: reconvla.jpg, width: 1832, height: 1178}
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/38921
+  preprint: https://arxiv.org/abs/2508.10333
+  project: https://zionchow.github.io/ReconVLA/
+  code: https://github.com/OpenHelix-Team/ReconVLA
+
+- title: "FlowVLA: Visual Chain of Thought-Based Motion Reasoning for Vision-Language-Action Models"
+  venue: IEEE Transactions on Robotics 2026
+  authors: Zhide Zhong, Haodong Yan, Junfeng Li, Xiangchen Liu, Xin Gong, Tianran Zhang, Wenxuan Song, Jiayi Chen, Xinhu Zheng, Hesheng Wang, Haoang Li
+  image: {file: flowvla_teaser.png, width: 1524, height: 904}
+  paper: https://doi.org/10.1109/TRO.2026.3732824
+  preprint: https://arxiv.org/abs/2508.18269
+  project: https://irpn-lab.github.io/FlowVLA/
+
+- title: "Embodied Robot Manipulation in the Era of Foundation Models: Planning and Learning Perspectives"
+  venue: IEEE Transactions on Robotics 2026
+  authors: Shuanghao Bai*, Wenxuan Song*, Jiayi Chen, Yuheng Ji, Zhide Zhong, Jin Yang, Han Zhao, Wanqi Zhou, Zhe Li, Pengxiang Ding, Cheng Chi, Chang Xu, Xiaolong Zheng, Donglin Wang, Haoang Li, Shanghang Zhang, Badong Chen
+  paper: https://doi.org/10.1109/TRO.2026.3734032
+  preprint: https://arxiv.org/abs/2512.22983
+
+- title: "EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation"
+  venue: Preprint 2026
+  authors: Yikai Qin*, Yifei Deng*, Mingjian Liang*, Wenxuan Song*, Zepeng Lin*, Zhiyi Jiang*, Jiajun Fu, Qiao Sun, Huashuo Lei, Xicheng Gong, Jiayi Chen, Han Zhao, Shuanghao Bai, Pengxiang Ding, Pengwei Wang, Haoang Li
+  paper: https://arxiv.org/abs/2610.07969
+
+- title: "UniWAM: Unified World-Action Model"
+  venue: Preprint 2026
+  authors: Wenxuan Song, Jiayi Chen, Jingbo Wang, Shuai Zhou, Xicheng Gong, Zehua Fan, Ziyang Zhou, Junwu E, Haodong Yan, Fuhao Li, Qize Yu, Xu Huang, Pengwei Wang, Wen Chen, Shunbo Zhou, Haoang Li
+  paper: https://arxiv.org/abs/2610.02054
+  project: https://uniwam.github.io/
+  code: https://github.com/UniWAM/UniWAM
+
+- title: "Discrete Forcing: Infusing Discrete Guidance into Continuous Denoising for Few-Step Action Experts"
+  venue: Preprint 2026
+  authors: Jingbo Wang*, Wenxuan Song*, Wenhao Yu*, Han Zhao*, Xi Wang, Jiayi Chen, Donglin Wang, Yan Wang, Haoang Li
+  paper: https://arxiv.org/abs/2609.39526
+
+- title: "4D-WAM: Infusing Spatiotemporal Awareness into World Action Models through Trajectory Fields"
+  venue: Preprint 2026
+  authors: Lishan Yang*, Wenxuan Song*, Xi Wang, Pingyue Sheng, Zheng Fang, Ziyang Zhou, Junjie He, Haodong Yan, Jiayi Chen, Nan Sun, Qiao Sun, Pengwei Wang, Lingqiao Liu, Yan Wang, Yuxiang Gao, Feras Dayoub, Haoang Li
+  paper: https://arxiv.org/abs/2608.08023
+
+- title: "Is Forward Prediction Enough? Physical State Grounding for JEPA World Models"
+  venue: Preprint 2026
+  authors: Haodong Yan*, Jiaguan Zhu*, Mingyuan Jia, Ruiqing Yin, Junjie He, Zhide Zhong, Junfeng Li, Jinxuan Lu, Hengtao Li, Tianran Zhang, Jiayi Chen, Wenxuan Song, Wen Chen, Yuxiang Gao, Haoang Li
+  paper: https://arxiv.org/abs/2608.06799
+
+- title: "RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark"
+  venue: Preprint 2026
+  authors: Huashuo Lei*, Wenxuan Song*, Huarui Zhang, Jieyuan Pei, Jiayi Chen, Haodong Yan, Han Zhao, Pengxiang Ding, Jiawen Wen, Zhipeng Zhang, Lida Huang, Donglin Wang, Yan Wang, Haoang Li
+  paper: https://arxiv.org/abs/2605.10921
+  project: https://robomemarena.github.io/
+  code: https://github.com/OpenHelix-Team/RoboMemArena
+
+- title: "Towards a Unified Understanding of Robot Manipulation: A Comprehensive Survey"
+  venue: Preprint 2025
+  authors: Shuanghao Bai, Wenxuan Song, Jiayi Chen, Yuheng Ji, Zhide Zhong, Jin Yang, Han Zhao, Wanqi Zhou, Wei Zhao, Zhe Li, Pengxiang Ding, Cheng Chi, Haoang Li, Chang Xu, Xiaolong Zheng, Donglin Wang, Shanghang Zhang, Badong Chen
+  image: {file: survey.png, width: 1241, height: 530}
+  paper: https://arxiv.org/abs/2510.10903
+  resources: https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation

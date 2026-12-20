@@ -1,0 +1,31 @@
+{% for paper in site.data.publications %}
+<div class="paper-box{% unless paper.image %} paper-box--text-only{% endunless %}">
+  {% if paper.image %}
+  <div class="paper-box-image">
+    <img src="images/{{ paper.image.file }}" width="{{ paper.image.width }}" height="{{ paper.image.height }}"
+         alt="{{ paper.model | default: paper.title | escape }} overview" loading="lazy">
+  </div>
+  {% endif %}
+  <div class="paper-box-text">
+    <h2><a href="{{ paper.paper }}">{{ paper.title | escape }}</a>{% if paper.model %} ({{ paper.model }}){% endif %}</h2>
+    <p class="paper-venue">{{ paper.venue }}{% if paper.award %} · <a class="paper-award" href="{{ paper.award_url }}">{{ paper.award }}</a>{% endif %}</p>
+    <p class="paper-authors">
+      {%- assign authors = paper.authors | split: ", " -%}
+      {%- for author in authors -%}
+        {%- assign name = author | remove: "*" -%}
+        {%- if name == site.author.name -%}<strong>{{ name }}</strong>{%- else -%}{{ name }}{%- endif -%}
+        {%- if author contains "*" -%}<sup>*</sup>{%- endif -%}
+        {%- unless forloop.last -%}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    {% if paper.note %}<p class="paper-note">{{ paper.note }}</p>{% endif %}
+    <div class="paper-links">
+      <a href="{{ paper.paper }}">Paper</a>
+      {% if paper.preprint %}<a href="{{ paper.preprint }}">arXiv</a>{% endif %}
+      {% if paper.project %}<a href="{{ paper.project }}">Project</a>{% endif %}
+      {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+      {% if paper.resources %}<a href="{{ paper.resources }}">Resources</a>{% endif %}
+    </div>
+  </div>
+</div>
+{% endfor %}
