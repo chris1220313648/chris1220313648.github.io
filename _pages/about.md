@@ -36,4 +36,5 @@ My research focuses on embodied intelligence. I study how vision-language-action
 # 💻 Internships
 {: #-internships}
 
+- *Sep 2026 – present*, **Xiaomi**. I am an intern on the Robotics Foundation Model team through Xiaomi’s Top Talent Program.
 - *Feb 2024 – Jun 2024*, IO Intelligence, China.
