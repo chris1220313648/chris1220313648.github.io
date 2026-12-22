@@ -10,6 +10,13 @@
   project: https://irpn-eai.github.io/UD-VLA.github.io/
   code: https://github.com/OpenHelix-Team/Unified-Diffusion-VLA
 
+- title: "UniWAM: Unified World-Action Model"
+  venue: Preprint 2026
+  authors: Jiayi Chen, Wenxuan Song, Jingbo Wang, Shuai Zhou, Xicheng Gong, Zehua Fan, Ziyang Zhou, Junwu E, Haodong Yan, Fuhao Li, Qize Yu, Xu Huang, Pengwei Wang, Wen Chen, Shunbo Zhou, Haoang Li
+  paper: https://arxiv.org/abs/2610.02054
+  project: https://uniwam.github.io/
+  code: https://github.com/UniWAM/UniWAM
+
 - title: "DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching"
   venue: Preprint 2026
   authors: Jiayi Chen*, Wenxuan Song*, Jiaxin Fang, Ruiqing Yin, Jingbo Wang, Shuai Chen, Jieyuan Pei, Yikai Qin, Feifan Chen, Haodong Yan, Zhide Zhong, Wen Chen, Yan Wang, Yuxiang Gao, Haoang Li
@@ -87,13 +94,6 @@
   venue: Preprint 2026
   authors: Yikai Qin*, Yifei Deng*, Mingjian Liang*, Wenxuan Song*, Zepeng Lin*, Zhiyi Jiang*, Jiajun Fu, Qiao Sun, Huashuo Lei, Xicheng Gong, Jiayi Chen, Han Zhao, Shuanghao Bai, Pengxiang Ding, Pengwei Wang, Haoang Li
   paper: https://arxiv.org/abs/2610.07969
-
-- title: "UniWAM: Unified World-Action Model"
-  venue: Preprint 2026
-  authors: Wenxuan Song, Jiayi Chen, Jingbo Wang, Shuai Zhou, Xicheng Gong, Zehua Fan, Ziyang Zhou, Junwu E, Haodong Yan, Fuhao Li, Qize Yu, Xu Huang, Pengwei Wang, Wen Chen, Shunbo Zhou, Haoang Li
-  paper: https://arxiv.org/abs/2610.02054
-  project: https://uniwam.github.io/
-  code: https://github.com/UniWAM/UniWAM
 
 - title: "Discrete Forcing: Infusing Discrete Guidance into Continuous Denoising for Few-Step Action Experts"
   venue: Preprint 2026
