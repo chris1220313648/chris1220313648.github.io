@@ -1,6 +1,13 @@
 # Display order: first and co-first authorship first, then other work.
 # Within each group, use descending publication year (preprint year if unpublished).
 # A trailing * marks each equal contributor.
+- title: "UniWAM: Unified World-Action Model"
+  venue: ICLR 2027
+  authors: Jiayi Chen, Wenxuan Song, Jingbo Wang, Shuai Zhou, Xicheng Gong, Zehua Fan, Ziyang Zhou, Junwu E, Haodong Yan, Fuhao Li, Qize Yu, Xu Huang, Pengwei Wang, Wen Chen, Shunbo Zhou, Haoang Li
+  paper: https://arxiv.org/abs/2610.02054
+  project: https://uniwam.github.io/
+  code: https://github.com/UniWAM/UniWAM
+
 - title: "Unified Diffusion VLA: Vision-Language-Action Model via Joint Discrete Denoising Diffusion Process"
   venue: ICLR 2026
   authors: Jiayi Chen*, Wenxuan Song*, Pengxiang Ding, Ziyang Zhou, Han Zhao, Feilong Tang, Donglin Wang, Haoang Li
@@ -9,13 +16,6 @@
   preprint: https://arxiv.org/abs/2511.01718
   project: https://irpn-eai.github.io/UD-VLA.github.io/
   code: https://github.com/OpenHelix-Team/Unified-Diffusion-VLA
-
-- title: "UniWAM: Unified World-Action Model"
-  venue: Preprint 2026
-  authors: Jiayi Chen, Wenxuan Song, Jingbo Wang, Shuai Zhou, Xicheng Gong, Zehua Fan, Ziyang Zhou, Junwu E, Haodong Yan, Fuhao Li, Qize Yu, Xu Huang, Pengwei Wang, Wen Chen, Shunbo Zhou, Haoang Li
-  paper: https://arxiv.org/abs/2610.02054
-  project: https://uniwam.github.io/
-  code: https://github.com/UniWAM/UniWAM
 
 - title: "DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching"
   venue: Preprint 2026
